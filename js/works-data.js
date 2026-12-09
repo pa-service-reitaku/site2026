@@ -55,6 +55,10 @@ window.WORKS_DATA = [
         label: "麗澤大学の記事",
         url: "https://www.reitaku-u.ac.jp/news/research/1778548/",
       },
+      {
+        label: "YouTube動画",
+        url: "https://youtu.be/dYdgoaUrFj8?si=VFx-4x2xLzlRYTGU",
+      },
     ],
     note: "",
   },
@@ -67,7 +71,7 @@ window.WORKS_DATA = [
         url: "https://www.reitaku-u.ac.jp/news/life/1778376/",
       },
       {
-        label: "YouTube動画",
+        label: "YouTube動画（撮影のみ担当）",
         url: "https://youtu.be/EpXJhSf42_I?si=X_qYbVDYFwmYZ7Ks",
       },
     ],
@@ -93,7 +97,7 @@ window.WORKS_DATA = [
         url: "https://www.reitaku-u.ac.jp/news/life/1778300/",
       },
       {
-        label: "YouTube動画",
+        label: "YouTube動画（撮影のみ担当）",
         url: "https://youtu.be/PryNxuzU0k8?si=l0pl2HGrsxc_so7X",
       },
     ],
@@ -108,7 +112,7 @@ window.WORKS_DATA = [
         url: "https://www.reitaku-u.ac.jp/news/event/1778032/",
       },
       {
-        label: "YouTube動画",
+        label: "YouTube動画（撮影のみ担当）",
         url: "https://youtu.be/wp7ZM3ROT5E?si=bLQ3BBEBT1_zZqje",
       },
     ],
@@ -133,6 +137,10 @@ window.WORKS_DATA = [
         label: "麗澤大学の記事",
         url: "https://www.reitaku-u.ac.jp/news/event/1777885/",
       },
+        {
+        label: "YouTube動画",
+        url: "https://youtu.be/iPtnnknoN_4?si=QuchV7TMrGVLSKlE",
+      },
     ],
     note: "",
   },
@@ -156,8 +164,8 @@ window.WORKS_DATA = [
         url: "https://sites.google.com/reitaku.jp/infopresen/%E9%81%8E%E5%8E%BB%E3%81%AE%E7%99%BA%E8%A1%A8%E4%BC%9A?authuser=0#h.fnp9rvn4okqn",
       },
       {
-        label: "YouTube動画",
-        url: "https://www.youtube.com/live/5HZlDvzYetg?si=EboLdDL7B0Qkid11",
+        label: "配信アーカイブ",
+        url: "https://www.youtube.com/live/5HZlDvzYetg",
       },
     ],
     note: "",
@@ -183,7 +191,7 @@ window.WORKS_DATA = [
         url: "https://www.reitaku-u.ac.jp/news/life/1777655/",
       },
       {
-        label: "YouTube動画",
+        label: "YouTube動画（撮影のみ担当）",
         url: "https://youtu.be/Nzd59WvonB0?si=6Vo0oFt_Z5nijkgz",
       },
     ],
