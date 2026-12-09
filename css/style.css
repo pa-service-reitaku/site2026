@@ -841,6 +841,28 @@ figure {
   color: var(--red);
 }
 
+.work-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.work-links a {
+  color: #287f9c;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.work-links a:hover,
+.work-links a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .work-item .work-note {
   margin: 8px 0 0;
   color: var(--muted);
