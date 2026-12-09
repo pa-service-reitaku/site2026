@@ -56,21 +56,30 @@ document.addEventListener("DOMContentLoaded", () => {
         <div class="year-items">
           ${entries.map((work) => {
             const dateText = formatDate(work.date);
-            const hasLink = Boolean(work.url && work.url.trim());
-            const cardTag = hasLink ? "a" : "article";
-            const linkAttributes = hasLink
-              ? `href="${escapeAttribute(work.url)}" target="_blank" rel="noopener noreferrer"`
+            const links = Array.isArray(work.links)
+              ? work.links.filter((link) => link.url && link.url.trim())
+              : [];
+            const hasLink = links.length > 0;
+            const linkList = hasLink
+              ? `<ul class="work-links">${links.map((link) => `
+                  <li>
+                    <a href="${escapeAttribute(link.url)}" target="_blank" rel="noopener noreferrer">
+                      ${escapeHtml(link.label)} <span aria-hidden="true">↗</span>
+                    </a>
+                  </li>
+                `).join("")}</ul>`
               : "";
             const note = work.note
               ? `<p class="work-note">${escapeHtml(work.note)}</p>`
               : "";
 
             return `
-              <${cardTag} class="work-item${hasLink ? " is-linked" : ""}" ${linkAttributes}>
+              <article class="work-item${hasLink ? " is-linked" : ""}">
                 <time datetime="${escapeAttribute(work.date)}">${escapeHtml(dateText)}</time>
-                <h3>${escapeHtml(work.title)}${hasLink ? '<span aria-hidden="true">↗</span>' : ""}</h3>
+                <h3>${escapeHtml(work.title)}</h3>
                 ${note}
-              </${cardTag}>
+                ${linkList}
+              </article>
             `;
           }).join("")}
         </div>
@@ -106,13 +115,13 @@ document.addEventListener("DOMContentLoaded", () => {
       "",
       "イベント支援について、相談・依頼を希望します。",
       "",
-      "団体名・主催者名：",
-      "ご担当者氏名・連絡先：",
-      "イベント名：",
-      "開催日時（リハーサル含む）：",
-      "開催場所：",
-      "希望するサポート内容（音響 / 投影 / 照明 / 配信 / 撮影・編集 / 機材貸し出し / 未定）：",
-      "その他・ご相談事項：",
+      "■ 団体名・主催者名：",
+      "■ ご担当者氏名・連絡先：",
+      "■ イベント名：",
+      "■ 開催日時（リハーサル含む）：",
+      "■ 開催場所：",
+      "■ 希望するサポート内容（音響 / 配信 / 撮影・編集 / 機材貸し出し / 未定）：",
+      "■ その他・ご相談事項：",
       "",
     ].join("\n"),
     join: [
@@ -120,11 +129,11 @@ document.addEventListener("DOMContentLoaded", () => {
       "",
       "麗澤PAサービスの活動に興味があり、見学・参加を希望します。",
       "",
-      "氏名：",
-      "学部・学年：",
-      "学籍番号：",
-      "興味のある分野（音響 / 配信 / 撮影 / 編集 / すべて）：",
-      "質問・メッセージ：",
+      "■ 氏名：",
+      "■ 学部・学年：",
+      "■ 学籍番号：",
+      "■ 興味のある分野（音響 / 配信 / 撮影・編集 / すべて）：",
+      "■ 質問・メッセージ：",
       "",
     ].join("\n"),
   };
