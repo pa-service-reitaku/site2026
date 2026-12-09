@@ -1,12 +1,11 @@
 /*
  * 活動実績データです。
  * リンクは links 配列に追加できます。リンクがない場合は空配列にします。
- * 公開できるイベント名・日付・外部リンクのみを登録してください。
  */
 window.WORKS_DATA = [
   {
     date: "2026-12-05",
-    title: "R-CISS設立記念シンポジウム",
+    title: "麗澤国際安全保障研究センター（R-CISS）設立記念シンポジウム",
     links: [
       {
         label: "麗澤大学の記事",
@@ -19,7 +18,10 @@ window.WORKS_DATA = [
     date: "2026-11-07",
     title: "英語劇グループ後期公演",
     links: [
-      { label: "麗澤大学の記事", url: "https://www.reitaku-u.ac.jp/news/life/1778767/" },
+      {
+        label: "麗澤大学の記事",
+        url: "https://www.reitaku-u.ac.jp/news/life/1778767/",
+      },
     ],
     note: "",
   },
@@ -38,7 +40,11 @@ window.WORKS_DATA = [
     date: "2026-06-28",
     title: "英語劇グループ前期公演",
     links: [
-      { label: "麗澤大学の記事", url: "https://www.reitaku-u.ac.jp/news/life/1778767/#:~:text=%E5%A5%B3%E6%88%BF%E3%81%AE%E7%89%A9%E8%AA%9E%E3%80%8F-,2026%E5%B9%B4%E5%BA%A6%E5%89%8D%E6%9C%9F%E5%85%AC%E6%BC%94,-%E3%81%A7%E3%81%AF%E3%80%81%E3%80%8E%E3%83%90%E3%83%BC%E3%82%B9%E3%81%AE" },],
+      {
+        label: "麗澤大学の記事",
+        url: "https://www.reitaku-u.ac.jp/news/life/1778767/#:~:text=%E5%A5%B3%E6%88%BF%E3%81%AE%E7%89%A9%E8%AA%9E%E3%80%8F-,2026%E5%B9%B4%E5%BA%A6%E5%89%8D%E6%9C%9F%E5%85%AC%E6%BC%94,-%E3%81%A7%E3%81%AF%E3%80%81%E3%80%8E%E3%83%90%E3%83%BC%E3%82%B9%E3%81%AE",
+      },
+    ],
     note: "",
   },
   {
