@@ -851,6 +851,9 @@ figure {
 }
 
 .work-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   color: #287f9c;
   font-size: 0.92rem;
   font-weight: 700;
