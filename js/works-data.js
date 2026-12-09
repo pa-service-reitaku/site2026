@@ -1,199 +1,187 @@
-/*
- * 活動実績データです。
- * リンクは links 配列に追加できます。リンクがない場合は空配列にします。
- */
-window.WORKS_DATA = [
-  {
-    date: "2026-12-05",
-    title: "麗澤国際安全保障研究センター（R-CISS）設立記念シンポジウム",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/event/1778857/",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2026-11-07",
-    title: "英語劇グループ後期公演",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/life/1778767/",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2026-07-20",
-    title: "地域未来プロジェクト",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/research/1778645/",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2026-06-28",
-    title: "英語劇グループ前期公演",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/life/1778767/#:~:text=%E5%A5%B3%E6%88%BF%E3%81%AE%E7%89%A9%E8%AA%9E%E3%80%8F-,2026%E5%B9%B4%E5%BA%A6%E5%89%8D%E6%9C%9F%E5%85%AC%E6%BC%94,-%E3%81%A7%E3%81%AF%E3%80%81%E3%80%8E%E3%83%90%E3%83%BC%E3%82%B9%E3%81%AE",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2026-05-30",
-    title: "JaLEC設立記念シンポジウム",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/research/1778548/",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2026-02-28",
-    title: "英語劇グループ卒業公演",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/life/1778376/",
-      },
-      {
-        label: "YouTube動画",
-        url: "https://youtu.be/EpXJhSf42_I?si=X_qYbVDYFwmYZ7Ks",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2026-02-13",
-    title: "工学部シンポジウム",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/research/1778396/",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2025-11-08",
-    title: "英語劇グループ後期公演",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/life/1778300/",
-      },
-      {
-        label: "YouTube動画",
-        url: "https://youtu.be/PryNxuzU0k8?si=l0pl2HGrsxc_so7X",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2025-06-28",
-    title: "英語劇グループ前期公演",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/event/1778032/",
-      },
-      {
-        label: "YouTube動画",
-        url: "https://youtu.be/wp7ZM3ROT5E?si=bLQ3BBEBT1_zZqje",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2025-06-21",
-    title: "麗澤大学ホームカミングデー",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/event/1778008/",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2025-05-31",
-    title: "廣池学園創立90周年シンポジウム",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/event/1777885/",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2025-03-01",
-    title: "英語劇グループ卒業公演",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/event/1777728/",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2025-02-14",
-    title: "ReIDAC（情報・データサイエンス・AIコンテスト）",
-    links: [
-      {
-        label: "YouTube動画",
-        url: "https://www.youtube.com/live/5HZlDvzYetg?si=EboLdDL7B0Qkid11",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2024-12-12",
-    title: "れいたくクロストーク",
-    links: [],
-    note: "",
-  },
-  {
-    date: "2024-11-14",
-    title: "れいたくクロストーク",
-    links: [],
-    note: "",
-  },
-  {
-    date: "2024-11-09",
-    title: "英語劇グループ後期公演",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/life/1777655/",
-      },
-      {
-        label: "YouTube動画",
-        url: "https://youtu.be/Nzd59WvonB0?si=6Vo0oFt_Z5nijkgz",
-      },
-    ],
-    note: "",
-  },
-  {
-    date: "2024-06-22",
-    title: "麗澤大学ホームカミングデー",
-    links: [
-      {
-        label: "麗澤大学の記事",
-        url: "https://www.reitaku-u.ac.jp/news/event/1777388/",
-      },
-    ],
-    note: "",
-  },
-];
+document.addEventListener("DOMContentLoaded", () => {
+  const menuButton = document.querySelector(".menu-toggle");
+  const navigation = document.querySelector(".site-nav");
+
+  if (menuButton && navigation) {
+    const closeMenu = () => {
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "メニューを開く");
+      navigation.classList.remove("is-open");
+    };
+
+    menuButton.addEventListener("click", () => {
+      const willOpen = menuButton.getAttribute("aria-expanded") !== "true";
+      menuButton.setAttribute("aria-expanded", String(willOpen));
+      menuButton.setAttribute("aria-label", willOpen ? "メニューを閉じる" : "メニューを開く");
+      navigation.classList.toggle("is-open", willOpen);
+    });
+
+    navigation.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeMenu();
+    });
+  }
+
+  const timeline = document.querySelector("#works-timeline");
+  const filters = document.querySelector("#year-filters");
+
+  if (timeline && filters && Array.isArray(window.WORKS_DATA)) {
+    const works = window.WORKS_DATA.slice().sort((first, second) => second.date.localeCompare(first.date));
+    const years = [...new Set(works.map((work) => work.date.slice(0, 4)))].sort().reverse();
+    const groups = new Map();
+
+    works.forEach((work) => {
+      const year = work.date.slice(0, 4);
+      if (!groups.has(year)) groups.set(year, []);
+      groups.get(year).push(work);
+    });
+
+    filters.innerHTML = ["すべて", ...years.map((year) => `${year}年度`)]
+      .map((label, index) => `
+        <button
+          class="year-filter${index === 0 ? " is-active" : ""}"
+          type="button"
+          data-year="${index === 0 ? "all" : years[index - 1]}"
+          aria-pressed="${index === 0}"
+        >${label}</button>
+      `)
+      .join("");
+
+    timeline.innerHTML = [...groups.entries()].map(([year, entries]) => `
+      <section class="year-group" data-year-group="${year}">
+        <h2>${year}<span>年度</span></h2>
+        <div class="year-items">
+          ${entries.map((work) => {
+            const dateText = formatDate(work.date);
+            const links = Array.isArray(work.links)
+              ? work.links.filter((link) =>
+                  typeof link.url === "string" && /^https?:\/\//i.test(link.url.trim())
+                )
+              : typeof work.url === "string" && /^https?:\/\//i.test(work.url.trim())
+                ? [{ label: "関連リンク", url: work.url.trim() }]
+              : [];
+            const hasLink = links.length > 0;
+            const linkList = hasLink
+              ? `<ul class="work-links">${links.map((link) => `
+                <li>
+                    <a class="work-link" href="${escapeAttribute(link.url.trim())}" target="_blank" rel="noopener noreferrer">
+                      ${escapeHtml(link.label)} <span aria-hidden="true">↗</span>
+                    </a>
+                  </li>
+                `).join("")}</ul>`
+              : "";
+            const note = work.note
+              ? `<p class="work-note">${escapeHtml(work.note)}</p>`
+              : "";
+
+            return `
+              <article class="work-item${hasLink ? " is-linked" : ""}">
+                <time datetime="${escapeAttribute(work.date)}">${escapeHtml(dateText)}</time>
+                <h3>${escapeHtml(work.title)}</h3>
+                ${note}
+                ${linkList}
+              </article>
+            `;
+          }).join("")}
+        </div>
+      </section>
+    `).join("");
+
+    filters.querySelectorAll(".year-filter").forEach((button) => {
+      button.addEventListener("click", () => {
+        const selectedYear = button.dataset.year;
+
+        filters.querySelectorAll(".year-filter").forEach((filter) => {
+          const isSelected = filter === button;
+          filter.classList.toggle("is-active", isSelected);
+          filter.setAttribute("aria-pressed", String(isSelected));
+        });
+
+        timeline.querySelectorAll("[data-year-group]").forEach((group) => {
+          group.hidden = selectedYear !== "all" && group.dataset.yearGroup !== selectedYear;
+        });
+      });
+    });
+  }
+
+  const emailAddress = "pa.service.reitaku@gmail.com";
+  const ccAddress = "so_takeshi@reitaku-u.ac.jp,a240868a@reitaku.jp";
+  const subjects = {
+    request: "【PAお問合せ】イベント支援の依頼",
+    join: "【PAお問合せ】麗澤PAサービス活動への参加希望",
+  };
+  const bodies = {
+    request: [
+      "麗澤PAサービス ご担当者様",
+      "",
+      "イベント支援について、相談・依頼を希望します。",
+      "",
+      "団体名・主催者名：",
+      "ご担当者氏名・連絡先：",
+      "イベント名：",
+      "開催日時（リハーサル含む）：",
+      "開催場所：",
+      "希望するサポート内容（音響 / 配信 / 撮影・編集 / 機材貸し出し / 未定）：",
+      "その他・ご相談事項：",
+      "",
+    ].join("\n"),
+    join: [
+      "麗澤PAサービス ご担当者様",
+      "",
+      "麗澤PAサービスの活動に興味があり、見学・参加を希望します。",
+      "",
+      "氏名：",
+      "学部・学年：",
+      "学籍番号：",
+      "興味のある分野（音響 / 配信 / 撮影・編集 / すべて）：",
+      "質問・メッセージ：",
+      "",
+    ].join("\n"),
+  };
+
+  document.querySelectorAll("[data-mail]").forEach((link) => {
+    const type = link.dataset.mail;
+    const query = new URLSearchParams({
+      cc: ccAddress,
+      subject: subjects[type],
+      body: bodies[type],
+    });
+    link.href = `mailto:${emailAddress}?${query.toString()}`;
+  });
+
+  const copyButton = document.querySelector("#copy-email");
+  const copyStatus = document.querySelector("#copy-status");
+
+  if (copyButton && copyStatus) {
+    copyButton.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(emailAddress);
+        copyStatus.textContent = "宛先をコピーしました。";
+      } catch {
+        copyStatus.textContent = `宛先：${emailAddress}`;
+      }
+    });
+  }
+});
+
+function formatDate(dateValue) {
+  const [year, month, day] = dateValue.split("-").map(Number);
+  return `${year}年${month}月${day}日`;
+}
+
+function escapeHtml(value) {
+  return String(value ?? "").replace(/[&<>"']/g, (character) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;",
+  })[character]);
+}
+
+function escapeAttribute(value) {
+  return escapeHtml(value).replace(/`/g, "&#96;");
+}
