@@ -5,10 +5,10 @@
  */
 window.WORKS_DATA = [
   {
-  date: "2026-12-05",
-  title: "R-CISS設立記念シンポジウム",
-  url: "https://www.reitaku-u.ac.jp/news/event/1778857/",
-  note: "",
+    date: "2026-12-05",
+    title: "R-CISS設立記念シンポジウム",
+    url: "https://www.reitaku-u.ac.jp/news/event/1778857/",
+    note: "",
   },
   {
     date: "2026-07-20",
