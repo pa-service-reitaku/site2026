@@ -151,6 +151,10 @@ window.WORKS_DATA = [
     date: "2025-02-14",
     title: "ReIDAC（情報・データサイエンス・AIコンテスト）",
     links: [
+        {
+        label: "公式サイト",
+        url: "https://sites.google.com/reitaku.jp/infopresen/%E9%81%8E%E5%8E%BB%E3%81%AE%E7%99%BA%E8%A1%A8%E4%BC%9A?authuser=0#h.fnp9rvn4okqn",
+      },
       {
         label: "YouTube動画",
         url: "https://www.youtube.com/live/5HZlDvzYetg?si=EboLdDL7B0Qkid11",
