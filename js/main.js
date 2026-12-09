@@ -57,13 +57,17 @@ document.addEventListener("DOMContentLoaded", () => {
           ${entries.map((work) => {
             const dateText = formatDate(work.date);
             const links = Array.isArray(work.links)
-              ? work.links.filter((link) => link.url && link.url.trim())
+              ? work.links.filter((link) =>
+                  typeof link.url === "string" && /^https?:\/\//i.test(link.url.trim())
+                )
+              : typeof work.url === "string" && /^https?:\/\//i.test(work.url.trim())
+                ? [{ label: "関連リンク", url: work.url.trim() }]
               : [];
             const hasLink = links.length > 0;
             const linkList = hasLink
               ? `<ul class="work-links">${links.map((link) => `
-                  <li>
-                    <a href="${escapeAttribute(link.url)}" target="_blank" rel="noopener noreferrer">
+                <li>
+                    <a class="work-link" href="${escapeAttribute(link.url.trim())}" target="_blank" rel="noopener noreferrer">
                       ${escapeHtml(link.label)} <span aria-hidden="true">↗</span>
                     </a>
                   </li>
@@ -115,13 +119,13 @@ document.addEventListener("DOMContentLoaded", () => {
       "",
       "イベント支援について、相談・依頼を希望します。",
       "",
-      "■ 団体名・主催者名：",
-      "■ ご担当者氏名・連絡先：",
-      "■ イベント名：",
-      "■ 開催日時（リハーサル含む）：",
-      "■ 開催場所：",
-      "■ 希望するサポート内容（音響 / 配信 / 撮影・編集 / 機材貸し出し / 未定）：",
-      "■ その他・ご相談事項：",
+      "団体名・主催者名：",
+      "ご担当者氏名・連絡先：",
+      "イベント名：",
+      "開催日時（リハーサル含む）：",
+      "開催場所：",
+      "希望するサポート内容（音響 / 配信 / 撮影・編集 / 機材貸し出し / 未定）：",
+      "その他・ご相談事項：",
       "",
     ].join("\n"),
     join: [
@@ -129,11 +133,11 @@ document.addEventListener("DOMContentLoaded", () => {
       "",
       "麗澤PAサービスの活動に興味があり、見学・参加を希望します。",
       "",
-      "■ 氏名：",
-      "■ 学部・学年：",
-      "■ 学籍番号：",
-      "■ 興味のある分野（音響 / 配信 / 撮影・編集 / すべて）：",
-      "■ 質問・メッセージ：",
+      "氏名：",
+      "学部・学年：",
+      "学籍番号：",
+      "興味のある分野（音響 / 配信 / 撮影・編集 / すべて）：",
+      "質問・メッセージ：",
       "",
     ].join("\n"),
   };
